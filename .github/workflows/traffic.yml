@@ -1,0 +1,64 @@
+name: traffic
+
+on:
+  schedule:
+    - cron: '17 6 * * 1'   # Mondays 06:17 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: traffic
+  cancel-in-progress: false
+
+jobs:
+  traffic:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      # Saves the repo's traffic (GitHub keeps only 14 days) to the traffic-data branch. Never touches main.
+      - name: Fetch traffic
+        env:
+          TRAFFIC_TOKEN: ${{ secrets.TRAFFIC_TOKEN }}
+          REPO: ${{ github.repository }}
+        run: |
+          set -euo pipefail
+          mkdir -p out
+          for kind in views clones popular/referrers popular/paths; do
+            name="${kind//\//-}"
+            curl -fsS \
+              -H "Authorization: Bearer ${TRAFFIC_TOKEN}" \
+              -H "Accept: application/vnd.github+json" \
+              -H "X-GitHub-Api-Version: 2022-11-28" \
+              "https://api.github.com/repos/${REPO}/traffic/${kind}" > "out/${name}.json"
+          done
+          day="$(date -u +%Y-%m-%d)"
+          jq -n --arg date "$day" \
+            --slurpfile views out/views.json --slurpfile clones out/clones.json \
+            --slurpfile referrers out/popular-referrers.json --slurpfile paths out/popular-paths.json \
+            '{date: $date, views: $views[0], clones: $clones[0], referrers: $referrers[0], paths: $paths[0]}' > "out/${day}.json"
+          echo "DAY=${day}" >> "$GITHUB_ENV"
+      - name: Save to the traffic-data branch
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          REPO: ${{ github.repository }}
+        run: |
+          set -euo pipefail
+          git init -q work
+          cd work
+          git remote add origin "https://x-access-token:${GH_TOKEN}@github.com/${REPO}.git"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if git ls-remote --exit-code --heads origin traffic-data >/dev/null 2>&1; then
+            git fetch -q --depth=1 origin traffic-data
+            git checkout -q -b traffic-data FETCH_HEAD
+          else
+            git checkout -q --orphan traffic-data
+          fi
+          mkdir -p traffic
+          cp "../out/${DAY}.json" "traffic/${DAY}.json"
+          git add traffic
+          if git diff --cached --quiet; then echo "No changes"; exit 0; fi
+          git commit -q -m "Traffic ${DAY}"
+          git push -q origin traffic-data
