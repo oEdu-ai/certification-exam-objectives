@@ -1,0 +1,521 @@
+{
+  "dataset": "certification-exam-objectives",
+  "publisher": "oEdu.ai",
+  "homepage": "https://oedu.ai",
+  "license": "CC-BY-4.0",
+  "exams": [
+    {
+      "code": "CCAR-F",
+      "name": "Anthropic Claude Architect Foundations",
+      "vendor": "Anthropic",
+      "vendorSlug": "anthropic",
+      "examSlug": "claude-architect-foundations",
+      "field": "AI",
+      "status": "active",
+      "questions": 60,
+      "questionFormatNote": null,
+      "durationMinutes": 120,
+      "passingScore": "720 on a scale of 100 to 1000",
+      "priceUsd": 125,
+      "retirementDate": null,
+      "domains": [
+        {
+          "name": "Agentic Architecture & Orchestration",
+          "weightPercent": 27,
+          "weightText": "27%"
+        },
+        {
+          "name": "Tool Design & MCP Integration",
+          "weightPercent": 18,
+          "weightText": "18%"
+        },
+        {
+          "name": "Claude Code Configuration & Workflows",
+          "weightPercent": 20,
+          "weightText": "20%"
+        },
+        {
+          "name": "Prompt Engineering & Structured Output",
+          "weightPercent": 20,
+          "weightText": "20%"
+        },
+        {
+          "name": "Context Management & Reliability",
+          "weightPercent": 15,
+          "weightText": "15%"
+        }
+      ],
+      "sources": [
+        "https://www.pearsonvue.com/us/en/anthropic.html",
+        "https://anthropic-partners.skilljar.com/claude-certified-architect-foundations-certification",
+        "https://anthropic-partners.skilljar.com/page/faq-certifications"
+      ],
+      "lastVerified": "2026-12-01",
+      "examGuideUrl": "https://oedu.ai/exams/anthropic/claude-architect-foundations/exam-guide/?utm_source=github&utm_medium=referral&utm_campaign=exam-objectives&utm_content=CCAR-F"
+    },
+    {
+      "code": "CCDV-F",
+      "name": "Anthropic Claude Developer Foundations",
+      "vendor": "Anthropic",
+      "vendorSlug": "anthropic",
+      "examSlug": "claude-developer-foundations",
+      "field": "AI",
+      "status": "active",
+      "questions": 53,
+      "questionFormatNote": null,
+      "durationMinutes": 120,
+      "passingScore": "720 on a scale of 100 to 1000",
+      "priceUsd": 125,
+      "retirementDate": null,
+      "domains": [
+        {
+          "name": "Agents and Workflows",
+          "weightPercent": 17,
+          "weightText": "17%"
+        },
+        {
+          "name": "Applications and Integration",
+          "weightPercent": 20,
+          "weightText": "20%"
+        },
+        {
+          "name": "Claude Code",
+          "weightPercent": 8,
+          "weightText": "8%"
+        },
+        {
+          "name": "Eval, Testing, and Debugging",
+          "weightPercent": 10,
+          "weightText": "10%"
+        },
+        {
+          "name": "Model Selection and Optimization",
+          "weightPercent": 12,
+          "weightText": "12%"
+        },
+        {
+          "name": "Prompt and Context Engineering",
+          "weightPercent": 15,
+          "weightText": "15%"
+        },
+        {
+          "name": "Security and Safety",
+          "weightPercent": 8,
+          "weightText": "8%"
+        },
+        {
+          "name": "Tools and MCP",
+          "weightPercent": 10,
+          "weightText": "10%"
+        }
+      ],
+      "sources": [
+        "https://anthropic-partners.skilljar.com/claude-certified-developer-foundations-certification",
+        "https://anthropic-partners.skilljar.com/page/faq-certifications",
+        "https://cc.sj-cdn.net/instructor/6nizmqk8tpzpfjvt6qmmav7rh/public/1794946716/Claude_Certified_Developer_-_Foundations_Exam_Guide.pdf",
+        "https://cc.sj-cdn.net/instructor/6nizmqk8tpzpfjvt6qmmav7rh/public/1794946771/Claude_Certified_Developer_-_Foundations_Exam_Guide_Updated_Dec_7.pdf"
+      ],
+      "lastVerified": "2026-11-27",
+      "examGuideUrl": "https://oedu.ai/exams/anthropic/claude-developer-foundations/exam-guide/?utm_source=github&utm_medium=referral&utm_campaign=exam-objectives&utm_content=CCDV-F"
+    },
+    {
+      "code": "AIF-C01",
+      "name": "AWS AI Practitioner",
+      "vendor": "AWS",
+      "vendorSlug": "aws",
+      "examSlug": "ai-practitioner",
+      "field": "AI",
+      "status": "active",
+      "questions": 65,
+      "questionFormatNote": null,
+      "durationMinutes": 90,
+      "passingScore": "700 on a scale of 100 to 1000",
+      "priceUsd": 100,
+      "retirementDate": null,
+      "domains": [
+        {
+          "name": "Fundamentals of AI and ML",
+          "weightPercent": 20,
+          "weightText": "20%"
+        },
+        {
+          "name": "Fundamentals of GenAI",
+          "weightPercent": 24,
+          "weightText": "24%"
+        },
+        {
+          "name": "Applications of Foundation Models",
+          "weightPercent": 28,
+          "weightText": "28%"
+        },
+        {
+          "name": "Guidelines for Responsible AI",
+          "weightPercent": 14,
+          "weightText": "14%"
+        },
+        {
+          "name": "Security, Compliance, and Governance for AI Solutions",
+          "weightPercent": 14,
+          "weightText": "14%"
+        }
+      ],
+      "sources": [
+        "https://aws.amazon.com/certification/certified-ai-practitioner/",
+        "https://aws.amazon.com/certification/faqs/?pp=cert&c=exam&z=6",
+        "https://docs.aws.amazon.com/aws-certification/latest/ai-practitioner-01/ai-practitioner-01.html",
+        "https://aws.amazon.com/certification/exams/",
+        "https://aws.amazon.com/certification/policies/after-testing/"
+      ],
+      "lastVerified": "2026-11-30",
+      "examGuideUrl": "https://oedu.ai/exams/aws/ai-practitioner/exam-guide/?utm_source=github&utm_medium=referral&utm_campaign=exam-objectives&utm_content=AIF-C01"
+    },
+    {
+      "code": "AIP-C01",
+      "name": "AWS Generative AI Developer",
+      "vendor": "AWS",
+      "vendorSlug": "aws",
+      "examSlug": "aip-c01",
+      "field": "AI",
+      "status": "active",
+      "questions": 75,
+      "questionFormatNote": null,
+      "durationMinutes": 180,
+      "passingScore": "750 on a scale of 100 to 1000",
+      "priceUsd": 300,
+      "retirementDate": null,
+      "domains": [
+        {
+          "name": "Foundation Model Integration, Data Management, and Compliance",
+          "weightPercent": 31,
+          "weightText": "31%"
+        },
+        {
+          "name": "Implementation and Integration",
+          "weightPercent": 26,
+          "weightText": "26%"
+        },
+        {
+          "name": "AI Safety, Security, and Governance",
+          "weightPercent": 20,
+          "weightText": "20%"
+        },
+        {
+          "name": "Operational Efficiency and Optimization for GenAI Applications",
+          "weightPercent": 12,
+          "weightText": "12%"
+        },
+        {
+          "name": "Testing, Validation, and Troubleshooting",
+          "weightPercent": 11,
+          "weightText": "11%"
+        }
+      ],
+      "sources": [
+        "https://aws.amazon.com/certification/certified-generative-ai-developer-professional/",
+        "https://aws.amazon.com/certification/faqs/",
+        "https://aws.amazon.com/certification/faqs/?pp=cert&c=exam&z=6",
+        "https://docs.aws.amazon.com/aws-certification/latest/ai-professional-01/ai-professional-01.html",
+        "https://aws.amazon.com/certification/policies/before-testing/"
+      ],
+      "lastVerified": "2026-12-08",
+      "examGuideUrl": "https://oedu.ai/exams/aws/aip-c01/exam-guide/?utm_source=github&utm_medium=referral&utm_campaign=exam-objectives&utm_content=AIP-C01"
+    },
+    {
+      "code": "SAA-C03",
+      "name": "AWS Solutions Architect Associate",
+      "vendor": "AWS",
+      "vendorSlug": "aws",
+      "examSlug": "solutions-architect-associate",
+      "field": "Cloud Computing",
+      "status": "active",
+      "questions": 65,
+      "questionFormatNote": null,
+      "durationMinutes": 130,
+      "passingScore": "720 on a scale of 100 to 1000",
+      "priceUsd": 150,
+      "retirementDate": null,
+      "domains": [
+        {
+          "name": "Design Secure Architectures",
+          "weightPercent": 30,
+          "weightText": "30%"
+        },
+        {
+          "name": "Design Resilient Architectures",
+          "weightPercent": 26,
+          "weightText": "26%"
+        },
+        {
+          "name": "Design High-Performing Architectures",
+          "weightPercent": 24,
+          "weightText": "24%"
+        },
+        {
+          "name": "Design Cost-Optimized Architectures",
+          "weightPercent": 20,
+          "weightText": "20%"
+        }
+      ],
+      "sources": [
+        "https://aws.amazon.com/certification/certified-solutions-architect-associate/",
+        "https://aws.amazon.com/certification/faqs/?pp=cert&c=exam&z=6",
+        "https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03/solutions-architect-associate-03.html"
+      ],
+      "lastVerified": "2026-12-08",
+      "examGuideUrl": "https://oedu.ai/exams/aws/solutions-architect-associate/exam-guide/?utm_source=github&utm_medium=referral&utm_campaign=exam-objectives&utm_content=SAA-C03"
+    },
+    {
+      "code": "XK0-006",
+      "name": "CompTIA Linux+",
+      "vendor": "CompTIA",
+      "vendorSlug": "comptia",
+      "examSlug": "linux-plus",
+      "field": "IT & Systems",
+      "status": "active",
+      "questions": 90,
+      "questionFormatNote": "Up to 90 questions",
+      "durationMinutes": 90,
+      "passingScore": "720 on a scale of 100 to 900",
+      "priceUsd": 399,
+      "retirementDate": null,
+      "domains": [
+        {
+          "name": "System Management",
+          "weightPercent": 23,
+          "weightText": "23%"
+        },
+        {
+          "name": "Services and User Management",
+          "weightPercent": 20,
+          "weightText": "20%"
+        },
+        {
+          "name": "Security",
+          "weightPercent": 18,
+          "weightText": "18%"
+        },
+        {
+          "name": "Automation, Orchestration, and Scripting",
+          "weightPercent": 17,
+          "weightText": "17%"
+        },
+        {
+          "name": "Troubleshooting",
+          "weightPercent": 22,
+          "weightText": "22%"
+        }
+      ],
+      "sources": [
+        "https://www.comptia.org/en-us/certifications/linux/"
+      ],
+      "lastVerified": "2026-12-07",
+      "examGuideUrl": "https://oedu.ai/exams/comptia/linux-plus/exam-guide/?utm_source=github&utm_medium=referral&utm_campaign=exam-objectives&utm_content=XK0-006"
+    },
+    {
+      "code": "SY0-701",
+      "name": "CompTIA Security+",
+      "vendor": "CompTIA",
+      "vendorSlug": "comptia",
+      "examSlug": "security-plus",
+      "field": "Cybersecurity",
+      "status": "active",
+      "questions": 90,
+      "questionFormatNote": "Up to 90 questions",
+      "durationMinutes": 90,
+      "passingScore": "750 on a scale of 100 to 900",
+      "priceUsd": 439,
+      "retirementDate": "2027-06-11",
+      "domains": [
+        {
+          "name": "General Security Concepts",
+          "weightPercent": 12,
+          "weightText": "12%"
+        },
+        {
+          "name": "Threats, Vulnerabilities, and Mitigations",
+          "weightPercent": 22,
+          "weightText": "22%"
+        },
+        {
+          "name": "Security Architecture",
+          "weightPercent": 18,
+          "weightText": "18%"
+        },
+        {
+          "name": "Security Operations",
+          "weightPercent": 28,
+          "weightText": "28%"
+        },
+        {
+          "name": "Security Program Management and Oversight",
+          "weightPercent": 20,
+          "weightText": "20%"
+        }
+      ],
+      "sources": [
+        "https://www.comptia.org/en/certifications/security/v7/"
+      ],
+      "lastVerified": "2026-11-23",
+      "examGuideUrl": "https://oedu.ai/exams/comptia/security-plus/exam-guide/?utm_source=github&utm_medium=referral&utm_campaign=exam-objectives&utm_content=SY0-701"
+    },
+    {
+      "code": "CAS-005",
+      "name": "CompTIA SecurityX",
+      "vendor": "CompTIA",
+      "vendorSlug": "comptia",
+      "examSlug": "securityx",
+      "field": "Cybersecurity",
+      "status": "active",
+      "questions": 90,
+      "questionFormatNote": "Up to 90 questions",
+      "durationMinutes": 165,
+      "passingScore": null,
+      "priceUsd": 544,
+      "retirementDate": null,
+      "domains": [
+        {
+          "name": "Governance, Risk, and Compliance",
+          "weightPercent": 20,
+          "weightText": "20%"
+        },
+        {
+          "name": "Security Architecture",
+          "weightPercent": 27,
+          "weightText": "27%"
+        },
+        {
+          "name": "Security Engineering",
+          "weightPercent": 31,
+          "weightText": "31%"
+        },
+        {
+          "name": "Security Operations",
+          "weightPercent": 22,
+          "weightText": "22%"
+        }
+      ],
+      "sources": [
+        "https://www.comptia.org/en-us/certifications/securityx/"
+      ],
+      "lastVerified": "2026-12-08",
+      "examGuideUrl": "https://oedu.ai/exams/comptia/securityx/exam-guide/?utm_source=github&utm_medium=referral&utm_campaign=exam-objectives&utm_content=CAS-005"
+    },
+    {
+      "code": "CISSP",
+      "name": "ISC2 CISSP",
+      "vendor": "ISC2",
+      "vendorSlug": "isc2",
+      "examSlug": "cissp",
+      "field": "Cybersecurity",
+      "status": "active",
+      "questions": 150,
+      "questionFormatNote": "Up to 150 questions",
+      "durationMinutes": 180,
+      "passingScore": "700 out of 1000",
+      "priceUsd": 749,
+      "retirementDate": null,
+      "domains": [
+        {
+          "name": "Security and Risk Management",
+          "weightPercent": null,
+          "weightText": null
+        },
+        {
+          "name": "Asset Security",
+          "weightPercent": null,
+          "weightText": null
+        },
+        {
+          "name": "Security Architecture and Engineering",
+          "weightPercent": null,
+          "weightText": null
+        },
+        {
+          "name": "Communication and Network Security",
+          "weightPercent": null,
+          "weightText": null
+        },
+        {
+          "name": "Identity and Access Management (IAM)",
+          "weightPercent": null,
+          "weightText": null
+        },
+        {
+          "name": "Security Assessment and Testing",
+          "weightPercent": null,
+          "weightText": null
+        },
+        {
+          "name": "Security Operations",
+          "weightPercent": null,
+          "weightText": null
+        },
+        {
+          "name": "Software Development Security",
+          "weightPercent": null,
+          "weightText": null
+        }
+      ],
+      "sources": [
+        "https://www.isc2.org/certifications/cissp",
+        "https://www.isc2.org/exams/schedule-exam",
+        "https://www.isc2.org/certifications/cissp/cissp-certification-exam-outline",
+        "https://www.isc2.org/exams/exam-day",
+        "https://www.isc2.org/exams/after-your-exam",
+        "https://www.isc2.org/training/online-self-paced/cissp-online-self-paced",
+        "https://www.isc2.org/register-for-exam",
+        "https://www.isc2.org/exams/after-your-exam/after-your-exam-cn",
+        "https://www.isc2.org/exams/before-your-exam"
+      ],
+      "lastVerified": "2026-12-08",
+      "examGuideUrl": "https://oedu.ai/exams/isc2/cissp/exam-guide/?utm_source=github&utm_medium=referral&utm_campaign=exam-objectives&utm_content=CISSP"
+    },
+    {
+      "code": "NCA-GENL",
+      "name": "NVIDIA NCA-GENL",
+      "vendor": "NVIDIA",
+      "vendorSlug": "nvidia",
+      "examSlug": "nca-genl",
+      "field": "AI",
+      "status": "active",
+      "questions": 60,
+      "questionFormatNote": "Up to 60 questions",
+      "durationMinutes": 60,
+      "passingScore": null,
+      "priceUsd": 125,
+      "retirementDate": null,
+      "domains": [
+        {
+          "name": "Core Machine Learning and AI Knowledge",
+          "weightPercent": 30,
+          "weightText": "30%"
+        },
+        {
+          "name": "Data Analysis",
+          "weightPercent": 14,
+          "weightText": "14%"
+        },
+        {
+          "name": "Experimentation",
+          "weightPercent": 22,
+          "weightText": "22%"
+        },
+        {
+          "name": "Software Development",
+          "weightPercent": 24,
+          "weightText": "24%"
+        },
+        {
+          "name": "Trustworthy AI",
+          "weightPercent": 10,
+          "weightText": "10%"
+        }
+      ],
+      "sources": [
+        "https://www.nvidia.com/en-us/learn/certification/generative-ai-llm-associate/"
+      ],
+      "lastVerified": "2026-12-07",
+      "examGuideUrl": "https://oedu.ai/exams/nvidia/nca-genl/exam-guide/?utm_source=github&utm_medium=referral&utm_campaign=exam-objectives&utm_content=NCA-GENL"
+    }
+  ]
+}

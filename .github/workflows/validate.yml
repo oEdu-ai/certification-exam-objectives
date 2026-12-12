@@ -1,0 +1,25 @@
+name: validate
+
+on:
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    name: validate
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Install ajv
+        run: npm install --no-save --no-package-lock --no-audit --no-fund ajv@8.17.1
+      - name: Schema, folders and UTM tags
+        run: node .github/scripts/check-dataset.mjs .
+      - name: Links (oedu.ai must be 200 with UTM kept, vendor sites only warn)
+        run: node .github/scripts/check-dataset.mjs . --links
