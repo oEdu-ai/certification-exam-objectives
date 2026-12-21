@@ -11,7 +11,7 @@ Exam facts and domain weights for the AWS Generative AI Developer exam, from AWS
 | Time limit | 180 minutes | [aws.amazon.com](https://aws.amazon.com/certification/certified-generative-ai-developer-professional/) |
 | Passing score | 750 on a scale of 100 to 1000 | [docs.aws.amazon.com](https://docs.aws.amazon.com/aws-certification/latest/ai-professional-01/ai-professional-01.html) |
 | Price (USD) | $300 | [aws.amazon.com](https://aws.amazon.com/certification/certified-generative-ai-developer-professional/) |
-| Last verified | 2026-12-08 | - |
+| Last verified | 2026-12-16 | - |
 
 ## Exam domains
 
