@@ -11,7 +11,7 @@ Exam facts and domain weights for the ISC2 CISSP exam, from ISC2's published exa
 | Time limit | 180 minutes | [isc2.org](https://www.isc2.org/certifications/cissp/cissp-certification-exam-outline) |
 | Passing score | 700 out of 1000 | [isc2.org](https://www.isc2.org/certifications/cissp/cissp-certification-exam-outline) |
 | Price (USD) | $749 | [isc2.org](https://www.isc2.org/certifications/cissp) |
-| Last verified | 2026-12-08 | - |
+| Last verified | 2026-12-16 | - |
 
 ## Exam domains
 

@@ -11,7 +11,7 @@ Exam facts and domain weights for the AWS Solutions Architect Associate exam, fr
 | Time limit | 130 minutes | [aws.amazon.com](https://aws.amazon.com/certification/certified-solutions-architect-associate/) |
 | Passing score | 720 on a scale of 100 to 1000 | [docs.aws.amazon.com](https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03/solutions-architect-associate-03.html) |
 | Price (USD) | $150 | [aws.amazon.com](https://aws.amazon.com/certification/certified-solutions-architect-associate/) |
-| Last verified | 2026-12-08 | - |
+| Last verified | 2026-12-16 | - |
 
 ## Exam domains
 

@@ -40,4 +40,4 @@ Found a mistake? Open an issue and include the vendor source link that shows the
 
 Not affiliated with or endorsed by any exam vendor. Vendor and exam names identify the exams only and are trademarks of their owners.
 
-Last updated 2026-12-08
+Last updated 2026-12-16
