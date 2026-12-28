@@ -7,11 +7,11 @@ Exam facts and domain weights for the Anthropic Claude Developer Foundations exa
 | Fact | Value | Source |
 | --- | --- | --- |
 | Exam code | CCDV-F | [anthropic-partners.skilljar.com](https://anthropic-partners.skilljar.com/claude-certified-developer-foundations-certification) |
-| Number of questions | 53 | [anthropic-partners.skilljar.com](https://anthropic-partners.skilljar.com/claude-certified-developer-foundations-certification) |
+| Number of questions | 70 | [anthropic-partners.skilljar.com](https://anthropic-partners.skilljar.com/claude-certified-developer-foundations-certification) |
 | Time limit | 120 minutes | [anthropic-partners.skilljar.com](https://anthropic-partners.skilljar.com/claude-certified-developer-foundations-certification) |
 | Passing score | 720 on a scale of 100 to 1000 | [anthropic-partners.skilljar.com](https://anthropic-partners.skilljar.com/claude-certified-developer-foundations-certification) |
 | Price (USD) | $125 | [anthropic-partners.skilljar.com](https://anthropic-partners.skilljar.com/claude-certified-developer-foundations-certification) |
-| Last verified | 2026-11-27 | - |
+| Last verified | 2026-12-23 | - |
 
 ## Exam domains
 

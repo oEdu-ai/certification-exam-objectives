@@ -7,7 +7,7 @@ An open, structured dataset of certification exam facts and official domain weig
 | Exam | Vendor | Code | Questions | Minutes |
 | --- | --- | --- | --- | --- |
 | [Anthropic Claude Architect Foundations](exams/anthropic/claude-architect-foundations/README.md) | Anthropic | CCAR-F | 60 | 120 |
-| [Anthropic Claude Developer Foundations](exams/anthropic/claude-developer-foundations/README.md) | Anthropic | CCDV-F | 53 | 120 |
+| [Anthropic Claude Developer Foundations](exams/anthropic/claude-developer-foundations/README.md) | Anthropic | CCDV-F | 70 | 120 |
 | [AWS AI Practitioner](exams/aws/ai-practitioner/README.md) | AWS | AIF-C01 | 65 | 90 |
 | [AWS Generative AI Developer](exams/aws/aip-c01/README.md) | AWS | AIP-C01 | 75 | 180 |
 | [AWS Solutions Architect Associate](exams/aws/solutions-architect-associate/README.md) | AWS | SAA-C03 | 65 | 130 |
@@ -40,4 +40,4 @@ Found a mistake? Open an issue and include the vendor source link that shows the
 
 Not affiliated with or endorsed by any exam vendor. Vendor and exam names identify the exams only and are trademarks of their owners.
 
-Last updated 2026-12-08
+Last updated 2026-12-23
