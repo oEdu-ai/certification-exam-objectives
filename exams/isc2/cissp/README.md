@@ -11,7 +11,7 @@ Exam facts and domain weights for the ISC2 CISSP exam, from ISC2's published exa
 | Time limit | 180 minutes | [isc2.org](https://www.isc2.org/certifications/cissp/cissp-certification-exam-outline) |
 | Passing score | 700 out of 1000 | [isc2.org](https://www.isc2.org/certifications/cissp/cissp-certification-exam-outline) |
 | Price (USD) | $749 | [isc2.org](https://www.isc2.org/certifications/cissp) |
-| Last verified | 2026-12-08 | - |
+| Last verified | 2026-12-23 | - |
 
 ## Exam domains
 
@@ -41,6 +41,6 @@ Exam facts and domain weights for the ISC2 CISSP exam, from ISC2's published exa
 ## Study resources
 
 - Official exam page from ISC2: https://www.isc2.org/certifications/cissp
-- Free exam guide and practice questions: [oEdu.ai CISSP exam guide](https://oedu.ai/exams/isc2/cissp/exam-guide/?utm_source=github&utm_medium=referral&utm_campaign=exam-objectives&utm_content=CISSP)
+- Free exam guide and practice questions: [oEdu.ai CISSP exam guide](https://oedu.ai/exams/isc2/cissp/exam-guide/?utm_source=github&utm_medium=referral&utm_campaign=exam-data&utm_content=CISSP)
 
-Not affiliated with or endorsed by ISC2. ISC2 and ISC2 CISSP are trademarks of their owners. Data by [oEdu.ai](https://oedu.ai/?utm_source=github&utm_medium=referral&utm_campaign=exam-objectives&utm_content=CISSP), licensed under CC BY 4.0.
+Not affiliated with or endorsed by ISC2. ISC2 and ISC2 CISSP are trademarks of their owners. Data by [oEdu.ai](https://oedu.ai/?utm_source=github&utm_medium=referral&utm_campaign=exam-data&utm_content=CISSP), licensed under CC BY 4.0.

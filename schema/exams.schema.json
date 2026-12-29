@@ -6,11 +6,12 @@
   "additionalProperties": false,
   "required": ["dataset", "publisher", "homepage", "license", "exams"],
   "properties": {
-    "dataset": { "const": "certification-exam-objectives" },
-    "publisher": { "const": "oEdu.ai" },
-    "homepage": { "const": "https://oedu.ai" },
-    "license": { "const": "CC-BY-4.0" },
+    "dataset": { "description": "Dataset identifier", "const": "certification-exam-objectives" },
+    "publisher": { "description": "Publisher of the dataset", "const": "oEdu.ai" },
+    "homepage": { "description": "Publisher website", "const": "https://oedu.ai" },
+    "license": { "description": "License of the data", "const": "CC-BY-4.0" },
     "exams": {
+      "description": "One entry per certification exam",
       "type": "array",
       "items": { "$ref": "#/definitions/exam" }
     }
@@ -24,25 +25,26 @@
         "durationMinutes", "passingScore", "priceUsd", "retirementDate", "domains", "sources", "lastVerified", "examGuideUrl"
       ],
       "properties": {
-        "code": { "type": "string", "minLength": 1 },
-        "name": { "type": "string", "minLength": 1 },
-        "vendor": { "type": "string", "minLength": 1 },
-        "vendorSlug": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$" },
-        "examSlug": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$" },
-        "field": { "type": "string", "minLength": 1 },
-        "status": { "enum": ["active", "retired"] },
-        "questions": { "type": ["integer", "null"], "minimum": 1 },
-        "questionFormatNote": { "type": ["string", "null"], "minLength": 1 },
-        "durationMinutes": { "type": ["number", "null"], "exclusiveMinimum": 0 },
-        "passingScore": { "type": ["string", "null"], "minLength": 1 },
-        "priceUsd": { "type": ["number", "null"], "minimum": 0 },
-        "retirementDate": { "type": ["string", "null"], "pattern": "^\\d{4}-\\d{2}-\\d{2}$" },
-        "domains": { "type": "array", "items": { "$ref": "#/definitions/domain" } },
-        "sources": { "type": "array", "items": { "type": "string", "pattern": "^https?://\\S+$" }, "uniqueItems": true },
-        "lastVerified": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" },
+        "code": { "description": "The vendor's exam code", "type": "string", "minLength": 1 },
+        "name": { "description": "Exam name with the vendor name", "type": "string", "minLength": 1 },
+        "vendor": { "description": "Vendor name", "type": "string", "minLength": 1 },
+        "vendorSlug": { "description": "Vendor identifier used in folder names and links", "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$" },
+        "examSlug": { "description": "Exam identifier used in folder names and links", "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$" },
+        "field": { "description": "Subject area", "type": "string", "minLength": 1 },
+        "status": { "description": "Whether the exam is still offered", "enum": ["active", "retired"] },
+        "questions": { "description": "Number of questions, null if not published", "type": ["integer", "null"], "minimum": 1 },
+        "questionFormatNote": { "description": "Qualifier for the question count, such as an upper limit", "type": ["string", "null"], "minLength": 1 },
+        "durationMinutes": { "description": "Time limit in minutes", "type": ["number", "null"], "exclusiveMinimum": 0 },
+        "passingScore": { "description": "Passing score in the vendor's own unit or scale", "type": ["string", "null"], "minLength": 1 },
+        "priceUsd": { "description": "Exam price in US dollars, null if there is no single USD price", "type": ["number", "null"], "minimum": 0 },
+        "retirementDate": { "description": "Retirement date (YYYY-MM-DD), null if none is announced", "type": ["string", "null"], "pattern": "^\\d{4}-\\d{2}-\\d{2}$" },
+        "domains": { "description": "Official exam domains in the published order", "type": "array", "items": { "$ref": "#/definitions/domain" } },
+        "sources": { "description": "Vendor documentation the facts come from", "type": "array", "items": { "type": "string", "pattern": "^https?://\\S+$" }, "uniqueItems": true },
+        "lastVerified": { "description": "Date the facts were last checked (YYYY-MM-DD)", "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" },
         "examGuideUrl": {
+          "description": "oEdu.ai Exam Guide for this exam",
           "type": "string",
-          "pattern": "^https://oedu\\.ai/exams/[a-z0-9-]+/[a-z0-9-]+/exam-guide/\\?utm_source=github&utm_medium=referral&utm_campaign=exam-objectives&utm_content=\\S+$"
+          "pattern": "^https://oedu\\.ai/exams/[a-z0-9-]+/[a-z0-9-]+/exam-guide/\\?utm_source=github&utm_medium=referral&utm_campaign=exam-data&utm_content=\\S+$"
         }
       }
     },
@@ -51,10 +53,10 @@
       "additionalProperties": false,
       "required": ["name", "weightPercent", "weightText"],
       "properties": {
-        "part": { "type": "string", "minLength": 1 },
-        "name": { "type": "string", "minLength": 1 },
-        "weightPercent": { "type": ["number", "null"], "minimum": 0, "maximum": 100 },
-        "weightText": { "type": ["string", "null"], "minLength": 1 }
+        "part": { "description": "Exam part the domain belongs to, present only for multi-part exams", "type": "string", "minLength": 1 },
+        "name": { "description": "Domain name", "type": "string", "minLength": 1 },
+        "weightPercent": { "description": "Weight as a single number, null if the vendor gives a range or none", "type": ["number", "null"], "minimum": 0, "maximum": 100 },
+        "weightText": { "description": "Weight as published", "type": ["string", "null"], "minLength": 1 }
       }
     }
   }

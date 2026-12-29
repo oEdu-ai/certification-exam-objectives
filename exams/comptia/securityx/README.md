@@ -29,6 +29,6 @@ Exam facts and domain weights for the CompTIA SecurityX exam, from CompTIA's pub
 ## Study resources
 
 - Official exam page from CompTIA: https://www.comptia.org/en-us/certifications/securityx/
-- Free exam guide and practice questions: [oEdu.ai CAS-005 exam guide](https://oedu.ai/exams/comptia/securityx/exam-guide/?utm_source=github&utm_medium=referral&utm_campaign=exam-objectives&utm_content=CAS-005)
+- Free exam guide and practice questions: [oEdu.ai CAS-005 exam guide](https://oedu.ai/exams/comptia/securityx/exam-guide/?utm_source=github&utm_medium=referral&utm_campaign=exam-data&utm_content=CAS-005)
 
-Not affiliated with or endorsed by CompTIA. CompTIA and CompTIA SecurityX are trademarks of their owners. Data by [oEdu.ai](https://oedu.ai/?utm_source=github&utm_medium=referral&utm_campaign=exam-objectives&utm_content=CAS-005), licensed under CC BY 4.0.
+Not affiliated with or endorsed by CompTIA. CompTIA and CompTIA SecurityX are trademarks of their owners. Data by [oEdu.ai](https://oedu.ai/?utm_source=github&utm_medium=referral&utm_campaign=exam-data&utm_content=CAS-005), licensed under CC BY 4.0.

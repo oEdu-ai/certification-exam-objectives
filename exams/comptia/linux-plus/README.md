@@ -30,6 +30,6 @@ Exam facts and domain weights for the CompTIA Linux+ exam, from CompTIA's publis
 ## Study resources
 
 - Official exam page from CompTIA: https://www.comptia.org/en-us/certifications/linux/
-- Free exam guide and practice questions: [oEdu.ai XK0-006 exam guide](https://oedu.ai/exams/comptia/linux-plus/exam-guide/?utm_source=github&utm_medium=referral&utm_campaign=exam-objectives&utm_content=XK0-006)
+- Free exam guide and practice questions: [oEdu.ai XK0-006 exam guide](https://oedu.ai/exams/comptia/linux-plus/exam-guide/?utm_source=github&utm_medium=referral&utm_campaign=exam-data&utm_content=XK0-006)
 
-Not affiliated with or endorsed by CompTIA. CompTIA and CompTIA Linux+ are trademarks of their owners. Data by [oEdu.ai](https://oedu.ai/?utm_source=github&utm_medium=referral&utm_campaign=exam-objectives&utm_content=XK0-006), licensed under CC BY 4.0.
+Not affiliated with or endorsed by CompTIA. CompTIA and CompTIA Linux+ are trademarks of their owners. Data by [oEdu.ai](https://oedu.ai/?utm_source=github&utm_medium=referral&utm_campaign=exam-data&utm_content=XK0-006), licensed under CC BY 4.0.

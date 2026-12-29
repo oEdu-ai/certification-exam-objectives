@@ -30,6 +30,6 @@ Exam facts and domain weights for the NVIDIA NCA-GENL exam, from NVIDIA's publis
 ## Study resources
 
 - Official exam page from NVIDIA: https://www.nvidia.com/en-us/learn/certification/generative-ai-llm-associate/
-- Free exam guide and practice questions: [oEdu.ai NCA-GENL exam guide](https://oedu.ai/exams/nvidia/nca-genl/exam-guide/?utm_source=github&utm_medium=referral&utm_campaign=exam-objectives&utm_content=NCA-GENL)
+- Free exam guide and practice questions: [oEdu.ai NCA-GENL exam guide](https://oedu.ai/exams/nvidia/nca-genl/exam-guide/?utm_source=github&utm_medium=referral&utm_campaign=exam-data&utm_content=NCA-GENL)
 
-Not affiliated with or endorsed by NVIDIA. NVIDIA and NVIDIA NCA-GENL are trademarks of their owners. Data by [oEdu.ai](https://oedu.ai/?utm_source=github&utm_medium=referral&utm_campaign=exam-objectives&utm_content=NCA-GENL), licensed under CC BY 4.0.
+Not affiliated with or endorsed by NVIDIA. NVIDIA and NVIDIA NCA-GENL are trademarks of their owners. Data by [oEdu.ai](https://oedu.ai/?utm_source=github&utm_medium=referral&utm_campaign=exam-data&utm_content=NCA-GENL), licensed under CC BY 4.0.

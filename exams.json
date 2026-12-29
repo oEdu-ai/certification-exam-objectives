@@ -51,7 +51,7 @@
         "https://anthropic-partners.skilljar.com/page/faq-certifications"
       ],
       "lastVerified": "2026-12-01",
-      "examGuideUrl": "https://oedu.ai/exams/anthropic/claude-architect-foundations/exam-guide/?utm_source=github&utm_medium=referral&utm_campaign=exam-objectives&utm_content=CCAR-F"
+      "examGuideUrl": "https://oedu.ai/exams/anthropic/claude-architect-foundations/exam-guide/?utm_source=github&utm_medium=referral&utm_campaign=exam-data&utm_content=CCAR-F"
     },
     {
       "code": "CCDV-F",
@@ -61,7 +61,7 @@
       "examSlug": "claude-developer-foundations",
       "field": "AI",
       "status": "active",
-      "questions": 53,
+      "questions": 70,
       "questionFormatNote": null,
       "durationMinutes": 120,
       "passingScore": "720 on a scale of 100 to 1000",
@@ -115,8 +115,121 @@
         "https://cc.sj-cdn.net/instructor/6nizmqk8tpzpfjvt6qmmav7rh/public/1794946716/Claude_Certified_Developer_-_Foundations_Exam_Guide.pdf",
         "https://cc.sj-cdn.net/instructor/6nizmqk8tpzpfjvt6qmmav7rh/public/1794946771/Claude_Certified_Developer_-_Foundations_Exam_Guide_Updated_Dec_7.pdf"
       ],
-      "lastVerified": "2026-11-27",
-      "examGuideUrl": "https://oedu.ai/exams/anthropic/claude-developer-foundations/exam-guide/?utm_source=github&utm_medium=referral&utm_campaign=exam-objectives&utm_content=CCDV-F"
+      "lastVerified": "2026-12-23",
+      "examGuideUrl": "https://oedu.ai/exams/anthropic/claude-developer-foundations/exam-guide/?utm_source=github&utm_medium=referral&utm_campaign=exam-data&utm_content=CCDV-F"
+    },
+    {
+      "code": "CCDV-P",
+      "name": "Anthropic Claude Developer Professional",
+      "vendor": "Anthropic",
+      "vendorSlug": "anthropic",
+      "examSlug": "claude-developer-professional",
+      "field": "AI",
+      "status": "active",
+      "questions": 70,
+      "questionFormatNote": null,
+      "durationMinutes": 120,
+      "passingScore": "720 on a scale of 100 to 1000",
+      "priceUsd": 175,
+      "retirementDate": null,
+      "domains": [
+        {
+          "name": "Advanced Agent Architecture and Orchestration",
+          "weightPercent": null,
+          "weightText": null
+        },
+        {
+          "name": "Production Integration, Reliability, and Knowledge Grounding",
+          "weightPercent": null,
+          "weightText": null
+        },
+        {
+          "name": "Observability and Production Monitoring",
+          "weightPercent": null,
+          "weightText": null
+        },
+        {
+          "name": "Advanced Debugging and Incident Response",
+          "weightPercent": null,
+          "weightText": null
+        },
+        {
+          "name": "Evaluation Engineering and Quality Assurance",
+          "weightPercent": null,
+          "weightText": null
+        },
+        {
+          "name": "Cost and Latency Optimization at Scale",
+          "weightPercent": null,
+          "weightText": null
+        },
+        {
+          "name": "Runtime Guardrails and Production Security",
+          "weightPercent": null,
+          "weightText": null
+        },
+        {
+          "name": "Agent Fleet Operations for Software Delivery",
+          "weightPercent": null,
+          "weightText": null
+        }
+      ],
+      "sources": [
+        "https://anthropic-partners.skilljar.com/path/claude-certified-developer-professional",
+        "https://anthropic-partners.skilljar.com/page/faq-certifications",
+        "https://www.pearsonvue.com/us/en/anthropic.html",
+        "https://cc.sj-cdn.net/instructor/6nizmqk8tpzpfjvt6qmmav7rh/public/1794947325/Claude_Certified_Developer-Professional_Exam_Guide.pdf"
+      ],
+      "lastVerified": "2026-12-23",
+      "examGuideUrl": "https://oedu.ai/exams/anthropic/claude-developer-professional/exam-guide/?utm_source=github&utm_medium=referral&utm_campaign=exam-data&utm_content=CCDV-P"
+    },
+    {
+      "code": "AIB-C01",
+      "name": "AWS AI Business Strategist",
+      "vendor": "AWS",
+      "vendorSlug": "aws",
+      "examSlug": "ai-business-strategist",
+      "field": "AI",
+      "status": "active",
+      "questions": 85,
+      "questionFormatNote": null,
+      "durationMinutes": 170,
+      "passingScore": "700 on a scale of 100 to 1000",
+      "priceUsd": 100,
+      "retirementDate": null,
+      "domains": [
+        {
+          "name": "AI Fundamentals and Literacy",
+          "weightPercent": 24,
+          "weightText": "24%"
+        },
+        {
+          "name": "AI Strategy and Business Value Creation",
+          "weightPercent": 28,
+          "weightText": "28%"
+        },
+        {
+          "name": "AI Governance and Responsible AI Leadership",
+          "weightPercent": 24,
+          "weightText": "24%"
+        },
+        {
+          "name": "Business Readiness, Leadership, and AI Transformation",
+          "weightPercent": 24,
+          "weightText": "24%"
+        }
+      ],
+      "sources": [
+        "https://aws.amazon.com/certification/certified-ai-business-strategist/",
+        "https://aws.amazon.com/certification/faqs/?pp=cert&c=exam&z=6",
+        "https://aws.amazon.com/certification/policies/during-testing/",
+        "https://docs.aws.amazon.com/aws-certification/latest/ai-business-strategist-01.html",
+        "https://aws.amazon.com/certification/faqs/",
+        "https://aws.amazon.com/certification/policies/before-testing/",
+        "https://aws.amazon.com/certification/policies/after-testing/"
+      ],
+      "lastVerified": "2026-12-27",
+      "examGuideUrl": "https://oedu.ai/exams/aws/ai-business-strategist/exam-guide/?utm_source=github&utm_medium=referral&utm_campaign=exam-data&utm_content=AIB-C01"
     },
     {
       "code": "AIF-C01",
@@ -167,7 +280,7 @@
         "https://aws.amazon.com/certification/policies/after-testing/"
       ],
       "lastVerified": "2026-11-30",
-      "examGuideUrl": "https://oedu.ai/exams/aws/ai-practitioner/exam-guide/?utm_source=github&utm_medium=referral&utm_campaign=exam-objectives&utm_content=AIF-C01"
+      "examGuideUrl": "https://oedu.ai/exams/aws/ai-practitioner/exam-guide/?utm_source=github&utm_medium=referral&utm_campaign=exam-data&utm_content=AIF-C01"
     },
     {
       "code": "AIP-C01",
@@ -217,8 +330,54 @@
         "https://docs.aws.amazon.com/aws-certification/latest/ai-professional-01/ai-professional-01.html",
         "https://aws.amazon.com/certification/policies/before-testing/"
       ],
-      "lastVerified": "2026-12-08",
-      "examGuideUrl": "https://oedu.ai/exams/aws/aip-c01/exam-guide/?utm_source=github&utm_medium=referral&utm_campaign=exam-objectives&utm_content=AIP-C01"
+      "lastVerified": "2026-12-23",
+      "examGuideUrl": "https://oedu.ai/exams/aws/aip-c01/exam-guide/?utm_source=github&utm_medium=referral&utm_campaign=exam-data&utm_content=AIP-C01"
+    },
+    {
+      "code": "DVA-C03",
+      "name": "AWS Developer Associate",
+      "vendor": "AWS",
+      "vendorSlug": "aws",
+      "examSlug": "developer-associate",
+      "field": "Cloud Computing",
+      "status": "active",
+      "questions": 65,
+      "questionFormatNote": null,
+      "durationMinutes": 130,
+      "passingScore": "720 on a scale of 100 to 1000",
+      "priceUsd": 150,
+      "retirementDate": null,
+      "domains": [
+        {
+          "name": "Development with AWS Services",
+          "weightPercent": 30,
+          "weightText": "30%"
+        },
+        {
+          "name": "Security",
+          "weightPercent": 26,
+          "weightText": "26%"
+        },
+        {
+          "name": "Testing and Deployment",
+          "weightPercent": 22,
+          "weightText": "22%"
+        },
+        {
+          "name": "Troubleshooting and Optimization",
+          "weightPercent": 22,
+          "weightText": "22%"
+        }
+      ],
+      "sources": [
+        "https://aws.amazon.com/certification/certified-developer-associate/",
+        "https://aws.amazon.com/certification/faqs/?pp=cert&c=exam&z=6",
+        "https://docs.aws.amazon.com/aws-certification/latest/developer-associate-03/developer-associate-03.html",
+        "https://aws.amazon.com/certification/policies/during-testing/",
+        "https://aws.amazon.com/certification/policies/before-testing/"
+      ],
+      "lastVerified": "2026-12-27",
+      "examGuideUrl": "https://oedu.ai/exams/aws/developer-associate/exam-guide/?utm_source=github&utm_medium=referral&utm_campaign=exam-data&utm_content=DVA-C03"
     },
     {
       "code": "SAA-C03",
@@ -261,8 +420,119 @@
         "https://aws.amazon.com/certification/faqs/?pp=cert&c=exam&z=6",
         "https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03/solutions-architect-associate-03.html"
       ],
-      "lastVerified": "2026-12-08",
-      "examGuideUrl": "https://oedu.ai/exams/aws/solutions-architect-associate/exam-guide/?utm_source=github&utm_medium=referral&utm_campaign=exam-objectives&utm_content=SAA-C03"
+      "lastVerified": "2026-12-23",
+      "examGuideUrl": "https://oedu.ai/exams/aws/solutions-architect-associate/exam-guide/?utm_source=github&utm_medium=referral&utm_campaign=exam-data&utm_content=SAA-C03"
+    },
+    {
+      "code": "200-301",
+      "name": "Cisco CCNA",
+      "vendor": "Cisco",
+      "vendorSlug": "cisco",
+      "examSlug": "ccna",
+      "field": "Networking",
+      "status": "active",
+      "questions": 120,
+      "questionFormatNote": null,
+      "durationMinutes": 120,
+      "passingScore": "825",
+      "priceUsd": 300,
+      "retirementDate": null,
+      "domains": [
+        {
+          "name": "Network Fundamentals",
+          "weightPercent": 20,
+          "weightText": "20%"
+        },
+        {
+          "name": "Network Access",
+          "weightPercent": 20,
+          "weightText": "20%"
+        },
+        {
+          "name": "IP Connectivity",
+          "weightPercent": 25,
+          "weightText": "25%"
+        },
+        {
+          "name": "IP Services",
+          "weightPercent": 10,
+          "weightText": "10%"
+        },
+        {
+          "name": "Security Fundamentals",
+          "weightPercent": 15,
+          "weightText": "15%"
+        },
+        {
+          "name": "Automation and Programmability",
+          "weightPercent": 10,
+          "weightText": "10%"
+        }
+      ],
+      "sources": [
+        "https://www.cisco.com/site/us/en/learn/training-certifications/exams/ccna.html",
+        "https://www.cisco.com/site/us/en/learn/training-certifications/exams/index.html",
+        "https://learningnetwork.cisco.com/s/ccna-v1-1-exam-topics",
+        "https://learningnetwork.cisco.com/s/certification-exam-tutorials",
+        "https://www.cisco.com/site/us/en/learn/training-certifications/certifications/enterprise/ccna/index.html"
+      ],
+      "lastVerified": "2026-12-25",
+      "examGuideUrl": "https://oedu.ai/exams/cisco/ccna/exam-guide/?utm_source=github&utm_medium=referral&utm_campaign=exam-data&utm_content=200-301"
+    },
+    {
+      "code": "350-401",
+      "name": "Cisco ENCOR",
+      "vendor": "Cisco",
+      "vendorSlug": "cisco",
+      "examSlug": "encor",
+      "field": "Networking",
+      "status": "active",
+      "questions": 110,
+      "questionFormatNote": null,
+      "durationMinutes": 120,
+      "passingScore": null,
+      "priceUsd": 400,
+      "retirementDate": null,
+      "domains": [
+        {
+          "name": "Architecture",
+          "weightPercent": 15,
+          "weightText": "15%"
+        },
+        {
+          "name": "Virtualization",
+          "weightPercent": 10,
+          "weightText": "10%"
+        },
+        {
+          "name": "Infrastructure",
+          "weightPercent": 30,
+          "weightText": "30%"
+        },
+        {
+          "name": "Network Assurance",
+          "weightPercent": 10,
+          "weightText": "10%"
+        },
+        {
+          "name": "Security",
+          "weightPercent": 20,
+          "weightText": "20%"
+        },
+        {
+          "name": "Automation and Artificial Intelligence",
+          "weightPercent": 15,
+          "weightText": "15%"
+        }
+      ],
+      "sources": [
+        "https://www.cisco.com/site/us/en/learn/training-certifications/exams/encor.html",
+        "https://learningnetwork.cisco.com/s/encor-exam-topics",
+        "https://learningnetwork.cisco.com/s/certification-exam-tutorials",
+        "https://www.cisco.com/site/us/en/learn/training-certifications/certifications/enterprise/ccnp-enterprise/index.html"
+      ],
+      "lastVerified": "2026-12-21",
+      "examGuideUrl": "https://oedu.ai/exams/cisco/encor/exam-guide/?utm_source=github&utm_medium=referral&utm_campaign=exam-data&utm_content=350-401"
     },
     {
       "code": "XK0-006",
@@ -309,7 +579,49 @@
         "https://www.comptia.org/en-us/certifications/linux/"
       ],
       "lastVerified": "2026-12-07",
-      "examGuideUrl": "https://oedu.ai/exams/comptia/linux-plus/exam-guide/?utm_source=github&utm_medium=referral&utm_campaign=exam-objectives&utm_content=XK0-006"
+      "examGuideUrl": "https://oedu.ai/exams/comptia/linux-plus/exam-guide/?utm_source=github&utm_medium=referral&utm_campaign=exam-data&utm_content=XK0-006"
+    },
+    {
+      "code": "CY0-001",
+      "name": "CompTIA SecAI+",
+      "vendor": "CompTIA",
+      "vendorSlug": "comptia",
+      "examSlug": "secai-plus",
+      "field": "AI",
+      "status": "active",
+      "questions": 60,
+      "questionFormatNote": "Up to 60 questions",
+      "durationMinutes": 60,
+      "passingScore": "600 on a scale of 100 to 900",
+      "priceUsd": 298,
+      "retirementDate": null,
+      "domains": [
+        {
+          "name": "Basic AI concepts related to cybersecurity",
+          "weightPercent": 17,
+          "weightText": "17%"
+        },
+        {
+          "name": "Securing AI systems",
+          "weightPercent": 40,
+          "weightText": "40%"
+        },
+        {
+          "name": "AI-assisted Security",
+          "weightPercent": 24,
+          "weightText": "24%"
+        },
+        {
+          "name": "AI Governance, Risk, and Compliance",
+          "weightPercent": 19,
+          "weightText": "19%"
+        }
+      ],
+      "sources": [
+        "https://www.comptia.org/en-us/certifications/secai/"
+      ],
+      "lastVerified": "2026-11-19",
+      "examGuideUrl": "https://oedu.ai/exams/comptia/secai-plus/exam-guide/?utm_source=github&utm_medium=referral&utm_campaign=exam-data&utm_content=CY0-001"
     },
     {
       "code": "SY0-701",
@@ -356,7 +668,7 @@
         "https://www.comptia.org/en/certifications/security/v7/"
       ],
       "lastVerified": "2026-11-23",
-      "examGuideUrl": "https://oedu.ai/exams/comptia/security-plus/exam-guide/?utm_source=github&utm_medium=referral&utm_campaign=exam-objectives&utm_content=SY0-701"
+      "examGuideUrl": "https://oedu.ai/exams/comptia/security-plus/exam-guide/?utm_source=github&utm_medium=referral&utm_campaign=exam-data&utm_content=SY0-701"
     },
     {
       "code": "CAS-005",
@@ -398,7 +710,70 @@
         "https://www.comptia.org/en-us/certifications/securityx/"
       ],
       "lastVerified": "2026-12-08",
-      "examGuideUrl": "https://oedu.ai/exams/comptia/securityx/exam-guide/?utm_source=github&utm_medium=referral&utm_campaign=exam-objectives&utm_content=CAS-005"
+      "examGuideUrl": "https://oedu.ai/exams/comptia/securityx/exam-guide/?utm_source=github&utm_medium=referral&utm_campaign=exam-data&utm_content=CAS-005"
+    },
+    {
+      "code": "AIGP",
+      "name": "IAPP AIGP",
+      "vendor": "IAPP",
+      "vendorSlug": "iapp",
+      "examSlug": "aigp",
+      "field": "AI",
+      "status": "active",
+      "questions": 100,
+      "questionFormatNote": null,
+      "durationMinutes": 165,
+      "passingScore": "300",
+      "priceUsd": 799,
+      "retirementDate": null,
+      "domains": [],
+      "sources": [
+        "https://iapp.org/certify/aigp/",
+        "https://store.iapp.org/aigp-exam/",
+        "https://store.iapp.org/aigp-ai-governance-professional",
+        "https://iapp.org/certify/faqs"
+      ],
+      "lastVerified": "2026-12-23",
+      "examGuideUrl": "https://oedu.ai/exams/iapp/aigp/exam-guide/?utm_source=github&utm_medium=referral&utm_campaign=exam-data&utm_content=AIGP"
+    },
+    {
+      "code": "AAISM",
+      "name": "ISACA AAISM",
+      "vendor": "ISACA",
+      "vendorSlug": "isaca",
+      "examSlug": "aaism",
+      "field": "Cybersecurity",
+      "status": "active",
+      "questions": 90,
+      "questionFormatNote": null,
+      "durationMinutes": 150,
+      "passingScore": null,
+      "priceUsd": null,
+      "retirementDate": null,
+      "domains": [
+        {
+          "name": "AI Governance and Program Management",
+          "weightPercent": 31,
+          "weightText": "31%"
+        },
+        {
+          "name": "AI Risk Management",
+          "weightPercent": 31,
+          "weightText": "31%"
+        },
+        {
+          "name": "AI Technologies and Controls",
+          "weightPercent": 38,
+          "weightText": "38%"
+        }
+      ],
+      "sources": [
+        "https://www.isaca.org/credentialing/aaism",
+        "https://www.isaca.org/-/media/files/isacadp/project/isaca/certification/general/exam-scheduling-guide_eng.pdf",
+        "https://www.isaca.org/credentialing/aaism/aaism-exam-content-outline"
+      ],
+      "lastVerified": "2026-11-25",
+      "examGuideUrl": "https://oedu.ai/exams/isaca/aaism/exam-guide/?utm_source=github&utm_medium=referral&utm_campaign=exam-data&utm_content=AAISM"
     },
     {
       "code": "CISSP",
@@ -467,8 +842,143 @@
         "https://www.isc2.org/exams/after-your-exam/after-your-exam-cn",
         "https://www.isc2.org/exams/before-your-exam"
       ],
-      "lastVerified": "2026-12-08",
-      "examGuideUrl": "https://oedu.ai/exams/isc2/cissp/exam-guide/?utm_source=github&utm_medium=referral&utm_campaign=exam-objectives&utm_content=CISSP"
+      "lastVerified": "2026-12-23",
+      "examGuideUrl": "https://oedu.ai/exams/isc2/cissp/exam-guide/?utm_source=github&utm_medium=referral&utm_campaign=exam-data&utm_content=CISSP"
+    },
+    {
+      "code": "KCNA",
+      "name": "Linux Foundation KCNA",
+      "vendor": "Linux Foundation",
+      "vendorSlug": "linux-foundation",
+      "examSlug": "kcna",
+      "field": "Cloud Computing",
+      "status": "active",
+      "questions": 60,
+      "questionFormatNote": null,
+      "durationMinutes": 90,
+      "passingScore": "75",
+      "priceUsd": 250,
+      "retirementDate": null,
+      "domains": [
+        {
+          "name": "Kubernetes Fundamentals",
+          "weightPercent": 44,
+          "weightText": "44%"
+        },
+        {
+          "name": "Container Orchestration",
+          "weightPercent": 28,
+          "weightText": "28%"
+        },
+        {
+          "name": "Cloud Native Application Delivery",
+          "weightPercent": 16,
+          "weightText": "16%"
+        },
+        {
+          "name": "Cloud Native Architecture",
+          "weightPercent": 12,
+          "weightText": "12%"
+        }
+      ],
+      "sources": [
+        "https://training.linuxfoundation.org/certification/kubernetes-cloud-native-associate/",
+        "https://training.linuxfoundation.org/cloud-containers/",
+        "https://training.linuxfoundation.org/wp-content/uploads/2024/10/KCNA.pdf"
+      ],
+      "lastVerified": "2026-12-18",
+      "examGuideUrl": "https://oedu.ai/exams/linux-foundation/kcna/exam-guide/?utm_source=github&utm_medium=referral&utm_campaign=exam-data&utm_content=KCNA"
+    },
+    {
+      "code": "AI-103",
+      "name": "Microsoft AI-103",
+      "vendor": "Microsoft",
+      "vendorSlug": "microsoft",
+      "examSlug": "ai-103",
+      "field": "AI",
+      "status": "active",
+      "questions": 60,
+      "questionFormatNote": null,
+      "durationMinutes": 100,
+      "passingScore": "700 on a scale of 1 to 1000",
+      "priceUsd": 165,
+      "retirementDate": null,
+      "domains": [
+        {
+          "name": "Plan and manage an Azure AI solution",
+          "weightPercent": null,
+          "weightText": null
+        },
+        {
+          "name": "Implement generative AI and agentic solutions",
+          "weightPercent": null,
+          "weightText": null
+        },
+        {
+          "name": "Implement Computer Vision Solutions",
+          "weightPercent": null,
+          "weightText": null
+        },
+        {
+          "name": "Implement Text Analysis Solutions",
+          "weightPercent": null,
+          "weightText": null
+        },
+        {
+          "name": "Implement Information Extraction Solutions",
+          "weightPercent": null,
+          "weightText": null
+        }
+      ],
+      "sources": [
+        "https://learn.microsoft.com/en-us/credentials/certifications/exams/ai-103/",
+        "https://learn.microsoft.com/en-us/credentials/support/retake-policy",
+        "https://learn.microsoft.com/en-us/credentials/certifications/register-schedule-exam",
+        "https://learn.microsoft.com/en-us/credentials/support/exam-and-assessment-lab-security-policies",
+        "https://learn.microsoft.com/en-us/credentials/certifications/exam-scoring-reports",
+        "https://learn.microsoft.com/en-us/credentials/certifications/azure-ai-apps-and-agents-developer-associate/",
+        "https://learn.microsoft.com/en-us/credentials/certifications/accommodations"
+      ],
+      "lastVerified": "2026-12-22",
+      "examGuideUrl": "https://oedu.ai/exams/microsoft/ai-103/exam-guide/?utm_source=github&utm_medium=referral&utm_campaign=exam-data&utm_content=AI-103"
+    },
+    {
+      "code": "AI-901",
+      "name": "Microsoft AI-901",
+      "vendor": "Microsoft",
+      "vendorSlug": "microsoft",
+      "examSlug": "ai-901",
+      "field": "AI",
+      "status": "active",
+      "questions": 60,
+      "questionFormatNote": null,
+      "durationMinutes": 60,
+      "passingScore": "700 on a scale of 1 to 1000",
+      "priceUsd": 99,
+      "retirementDate": null,
+      "domains": [
+        {
+          "name": "Identify AI concepts and capabilities",
+          "weightPercent": null,
+          "weightText": "40% to 45%"
+        },
+        {
+          "name": "Implement AI solutions by using Microsoft Foundry",
+          "weightPercent": null,
+          "weightText": "55% to 60%"
+        }
+      ],
+      "sources": [
+        "https://learn.microsoft.com/en-us/credentials/certifications/exams/ai-901/",
+        "https://learn.microsoft.com/en-us/credentials/support/retake-policy",
+        "https://learn.microsoft.com/en-us/credentials/certifications/exam-reschedule-and-cancellation-policy",
+        "https://learn.microsoft.com/en-us/credentials/certifications/online-exams",
+        "https://learn.microsoft.com/en-us/credentials/support/exam-duration-exam-experience",
+        "https://learn.microsoft.com/en-us/credentials/certifications/exam-scoring-reports",
+        "https://learn.microsoft.com/en-us/credentials/certifications/register-schedule-exam"
+      ],
+      "lastVerified": "2026-12-22",
+      "examGuideUrl": "https://oedu.ai/exams/microsoft/ai-901/exam-guide/?utm_source=github&utm_medium=referral&utm_campaign=exam-data&utm_content=AI-901"
     },
     {
       "code": "NCA-GENL",
@@ -515,7 +1025,121 @@
         "https://www.nvidia.com/en-us/learn/certification/generative-ai-llm-associate/"
       ],
       "lastVerified": "2026-12-07",
-      "examGuideUrl": "https://oedu.ai/exams/nvidia/nca-genl/exam-guide/?utm_source=github&utm_medium=referral&utm_campaign=exam-objectives&utm_content=NCA-GENL"
+      "examGuideUrl": "https://oedu.ai/exams/nvidia/nca-genl/exam-guide/?utm_source=github&utm_medium=referral&utm_campaign=exam-data&utm_content=NCA-GENL"
+    },
+    {
+      "code": "NCP-AII",
+      "name": "NVIDIA NCP-AII",
+      "vendor": "NVIDIA",
+      "vendorSlug": "nvidia",
+      "examSlug": "ncp-aii",
+      "field": "AI",
+      "status": "active",
+      "questions": 75,
+      "questionFormatNote": "Up to 75 questions",
+      "durationMinutes": 120,
+      "passingScore": null,
+      "priceUsd": 400,
+      "retirementDate": null,
+      "domains": [
+        {
+          "name": "System and Server Bring-Up",
+          "weightPercent": 31,
+          "weightText": "31%"
+        },
+        {
+          "name": "Physical Layer Management",
+          "weightPercent": 5,
+          "weightText": "5%"
+        },
+        {
+          "name": "Control Plane Installation and Configuration",
+          "weightPercent": 19,
+          "weightText": "19%"
+        },
+        {
+          "name": "Cluster Test and Verification",
+          "weightPercent": 33,
+          "weightText": "33%"
+        },
+        {
+          "name": "Troubleshooting and Optimization",
+          "weightPercent": 12,
+          "weightText": "12%"
+        }
+      ],
+      "sources": [
+        "https://www.nvidia.com/en-us/learn/certification/ai-infrastructure-professional/"
+      ],
+      "lastVerified": "2026-12-07",
+      "examGuideUrl": "https://oedu.ai/exams/nvidia/ncp-aii/exam-guide/?utm_source=github&utm_medium=referral&utm_campaign=exam-data&utm_content=NCP-AII"
+    },
+    {
+      "code": "PMI-CPMAI",
+      "name": "PMI-CPMAI",
+      "vendor": "PMI",
+      "vendorSlug": "pmi",
+      "examSlug": "cpmai",
+      "field": "Project Management",
+      "status": "active",
+      "questions": 120,
+      "questionFormatNote": null,
+      "durationMinutes": 160,
+      "passingScore": null,
+      "priceUsd": 699,
+      "retirementDate": null,
+      "domains": [],
+      "sources": [
+        "https://www.pmi.org/certifications/ai-project-management-cpmai",
+        "https://www.pearsonvue.com/us/en/pmi.html"
+      ],
+      "lastVerified": "2026-12-06",
+      "examGuideUrl": "https://oedu.ai/exams/pmi/cpmai/exam-guide/?utm_source=github&utm_medium=referral&utm_campaign=exam-data&utm_content=PMI-CPMAI"
+    },
+    {
+      "code": "PMI-ACP",
+      "name": "PMI-ACP",
+      "vendor": "PMI",
+      "vendorSlug": "pmi",
+      "examSlug": "pmi-acp",
+      "field": "Project Management",
+      "status": "active",
+      "questions": 120,
+      "questionFormatNote": null,
+      "durationMinutes": 180,
+      "passingScore": null,
+      "priceUsd": null,
+      "retirementDate": null,
+      "domains": [
+        {
+          "name": "Mindset",
+          "weightPercent": 28,
+          "weightText": "28%"
+        },
+        {
+          "name": "Leadership",
+          "weightPercent": 25,
+          "weightText": "25%"
+        },
+        {
+          "name": "Product",
+          "weightPercent": 19,
+          "weightText": "19%"
+        },
+        {
+          "name": "Delivery",
+          "weightPercent": 28,
+          "weightText": "28%"
+        }
+      ],
+      "sources": [
+        "https://www.pmi.org/certifications/agile-acp",
+        "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/generic-certification-handbook.pdf",
+        "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/agile-certified-exam-outline.pdf",
+        "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/agile-certified-practitioner-handbook.pdf?rev=bfe608d737904f5880653a90c6fe9bd1"
+      ],
+      "lastVerified": "2026-12-01",
+      "examGuideUrl": "https://oedu.ai/exams/pmi/pmi-acp/exam-guide/?utm_source=github&utm_medium=referral&utm_campaign=exam-data&utm_content=PMI-ACP"
     }
   ]
 }
