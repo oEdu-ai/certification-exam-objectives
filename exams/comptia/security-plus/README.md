@@ -31,6 +31,6 @@ Exam facts and domain weights for the CompTIA Security+ exam, from CompTIA's pub
 ## Study resources
 
 - Official exam page from CompTIA: https://www.comptia.org/en/certifications/security/v7/
-- Free exam guide and practice questions: [oEdu.ai SY0-701 exam guide](https://oedu.ai/exams/comptia/security-plus/exam-guide/?utm_source=github&utm_medium=referral&utm_campaign=exam-objectives&utm_content=SY0-701)
+- Free exam guide and practice questions: [oEdu.ai SY0-701 exam guide](https://oedu.ai/exams/comptia/security-plus/exam-guide/?utm_source=github&utm_medium=referral&utm_campaign=exam-data&utm_content=SY0-701)
 
-Not affiliated with or endorsed by CompTIA. CompTIA and CompTIA Security+ are trademarks of their owners. Data by [oEdu.ai](https://oedu.ai/?utm_source=github&utm_medium=referral&utm_campaign=exam-objectives&utm_content=SY0-701), licensed under CC BY 4.0.
+Not affiliated with or endorsed by CompTIA. CompTIA and CompTIA Security+ are trademarks of their owners. Data by [oEdu.ai](https://oedu.ai/?utm_source=github&utm_medium=referral&utm_campaign=exam-data&utm_content=SY0-701), licensed under CC BY 4.0.

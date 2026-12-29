@@ -7,11 +7,11 @@ Exam facts and domain weights for the Anthropic Claude Developer Foundations exa
 | Fact | Value | Source |
 | --- | --- | --- |
 | Exam code | CCDV-F | [anthropic-partners.skilljar.com](https://anthropic-partners.skilljar.com/claude-certified-developer-foundations-certification) |
-| Number of questions | 53 | [anthropic-partners.skilljar.com](https://anthropic-partners.skilljar.com/claude-certified-developer-foundations-certification) |
+| Number of questions | 70 | [anthropic-partners.skilljar.com](https://anthropic-partners.skilljar.com/claude-certified-developer-foundations-certification) |
 | Time limit | 120 minutes | [anthropic-partners.skilljar.com](https://anthropic-partners.skilljar.com/claude-certified-developer-foundations-certification) |
 | Passing score | 720 on a scale of 100 to 1000 | [anthropic-partners.skilljar.com](https://anthropic-partners.skilljar.com/claude-certified-developer-foundations-certification) |
 | Price (USD) | $125 | [anthropic-partners.skilljar.com](https://anthropic-partners.skilljar.com/claude-certified-developer-foundations-certification) |
-| Last verified | 2026-11-27 | - |
+| Last verified | 2026-12-23 | - |
 
 ## Exam domains
 
@@ -36,6 +36,6 @@ Exam facts and domain weights for the Anthropic Claude Developer Foundations exa
 ## Study resources
 
 - Official exam page from Anthropic: https://anthropic-partners.skilljar.com/claude-certified-developer-foundations-certification
-- Free exam guide and practice questions: [oEdu.ai CCDV-F exam guide](https://oedu.ai/exams/anthropic/claude-developer-foundations/exam-guide/?utm_source=github&utm_medium=referral&utm_campaign=exam-objectives&utm_content=CCDV-F)
+- Free exam guide and practice questions: [oEdu.ai CCDV-F exam guide](https://oedu.ai/exams/anthropic/claude-developer-foundations/exam-guide/?utm_source=github&utm_medium=referral&utm_campaign=exam-data&utm_content=CCDV-F)
 
-Not affiliated with or endorsed by Anthropic. Anthropic and Anthropic Claude Developer Foundations are trademarks of their owners. Data by [oEdu.ai](https://oedu.ai/?utm_source=github&utm_medium=referral&utm_campaign=exam-objectives&utm_content=CCDV-F), licensed under CC BY 4.0.
+Not affiliated with or endorsed by Anthropic. Anthropic and Anthropic Claude Developer Foundations are trademarks of their owners. Data by [oEdu.ai](https://oedu.ai/?utm_source=github&utm_medium=referral&utm_campaign=exam-data&utm_content=CCDV-F), licensed under CC BY 4.0.

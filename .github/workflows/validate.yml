@@ -23,3 +23,10 @@ jobs:
         run: node .github/scripts/check-dataset.mjs .
       - name: Links (oedu.ai must be 200 with UTM kept, vendor sites only warn)
         run: node .github/scripts/check-dataset.mjs . --links
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Citation file
+        run: |
+          pip install cffconvert==2.0.0
+          cffconvert --validate

@@ -34,6 +34,6 @@ Exam facts and domain weights for the AWS AI Practitioner exam, from AWS's publi
 ## Study resources
 
 - Official exam page from AWS: https://aws.amazon.com/certification/certified-ai-practitioner/
-- Free exam guide and practice questions: [oEdu.ai AIF-C01 exam guide](https://oedu.ai/exams/aws/ai-practitioner/exam-guide/?utm_source=github&utm_medium=referral&utm_campaign=exam-objectives&utm_content=AIF-C01)
+- Free exam guide and practice questions: [oEdu.ai AIF-C01 exam guide](https://oedu.ai/exams/aws/ai-practitioner/exam-guide/?utm_source=github&utm_medium=referral&utm_campaign=exam-data&utm_content=AIF-C01)
 
-Not affiliated with or endorsed by AWS. AWS and AWS AI Practitioner are trademarks of their owners. Data by [oEdu.ai](https://oedu.ai/?utm_source=github&utm_medium=referral&utm_campaign=exam-objectives&utm_content=AIF-C01), licensed under CC BY 4.0.
+Not affiliated with or endorsed by AWS. AWS and AWS AI Practitioner are trademarks of their owners. Data by [oEdu.ai](https://oedu.ai/?utm_source=github&utm_medium=referral&utm_campaign=exam-data&utm_content=AIF-C01), licensed under CC BY 4.0.

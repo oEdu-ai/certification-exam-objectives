@@ -32,6 +32,6 @@ Exam facts and domain weights for the Anthropic Claude Architect Foundations exa
 ## Study resources
 
 - Official exam page from Anthropic: https://www.pearsonvue.com/us/en/anthropic.html
-- Free exam guide and practice questions: [oEdu.ai CCAR-F exam guide](https://oedu.ai/exams/anthropic/claude-architect-foundations/exam-guide/?utm_source=github&utm_medium=referral&utm_campaign=exam-objectives&utm_content=CCAR-F)
+- Free exam guide and practice questions: [oEdu.ai CCAR-F exam guide](https://oedu.ai/exams/anthropic/claude-architect-foundations/exam-guide/?utm_source=github&utm_medium=referral&utm_campaign=exam-data&utm_content=CCAR-F)
 
-Not affiliated with or endorsed by Anthropic. Anthropic and Anthropic Claude Architect Foundations are trademarks of their owners. Data by [oEdu.ai](https://oedu.ai/?utm_source=github&utm_medium=referral&utm_campaign=exam-objectives&utm_content=CCAR-F), licensed under CC BY 4.0.
+Not affiliated with or endorsed by Anthropic. Anthropic and Anthropic Claude Architect Foundations are trademarks of their owners. Data by [oEdu.ai](https://oedu.ai/?utm_source=github&utm_medium=referral&utm_campaign=exam-data&utm_content=CCAR-F), licensed under CC BY 4.0.

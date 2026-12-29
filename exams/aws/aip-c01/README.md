@@ -11,7 +11,7 @@ Exam facts and domain weights for the AWS Generative AI Developer exam, from AWS
 | Time limit | 180 minutes | [aws.amazon.com](https://aws.amazon.com/certification/certified-generative-ai-developer-professional/) |
 | Passing score | 750 on a scale of 100 to 1000 | [docs.aws.amazon.com](https://docs.aws.amazon.com/aws-certification/latest/ai-professional-01/ai-professional-01.html) |
 | Price (USD) | $300 | [aws.amazon.com](https://aws.amazon.com/certification/certified-generative-ai-developer-professional/) |
-| Last verified | 2026-12-08 | - |
+| Last verified | 2026-12-23 | - |
 
 ## Exam domains
 
@@ -34,6 +34,6 @@ Exam facts and domain weights for the AWS Generative AI Developer exam, from AWS
 ## Study resources
 
 - Official exam page from AWS: https://aws.amazon.com/certification/certified-generative-ai-developer-professional/
-- Free exam guide and practice questions: [oEdu.ai AIP-C01 exam guide](https://oedu.ai/exams/aws/aip-c01/exam-guide/?utm_source=github&utm_medium=referral&utm_campaign=exam-objectives&utm_content=AIP-C01)
+- Free exam guide and practice questions: [oEdu.ai AIP-C01 exam guide](https://oedu.ai/exams/aws/aip-c01/exam-guide/?utm_source=github&utm_medium=referral&utm_campaign=exam-data&utm_content=AIP-C01)
 
-Not affiliated with or endorsed by AWS. AWS and AWS Generative AI Developer are trademarks of their owners. Data by [oEdu.ai](https://oedu.ai/?utm_source=github&utm_medium=referral&utm_campaign=exam-objectives&utm_content=AIP-C01), licensed under CC BY 4.0.
+Not affiliated with or endorsed by AWS. AWS and AWS Generative AI Developer are trademarks of their owners. Data by [oEdu.ai](https://oedu.ai/?utm_source=github&utm_medium=referral&utm_campaign=exam-data&utm_content=AIP-C01), licensed under CC BY 4.0.

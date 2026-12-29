@@ -34,7 +34,7 @@ for (const p of expected) if (!found.has(p)) fail(`${p} is missing for an exam i
 for (const p of found) if (!expected.has(p)) fail(`${p} has no exam in exams.json`);
 
 // oedu.ai links: UTM tags present in the text (always), and live behavior (--links)
-const required = { utm_source: 'github', utm_medium: 'referral', utm_campaign: 'exam-objectives' };
+const required = { utm_source: 'github', utm_medium: 'referral', utm_campaign: 'exam-data' };
 const urlsOf = (text) => [...text.replace(/`[^`]*`/g, '').matchAll(/https?:\/\/[^\s)>\]"]+/g)].map((m) => m[0].replace(/[.,;]+$/, ''));
 const oeduLinks = new Set(data.exams.map((e) => e.examGuideUrl));
 for (const p of ['README.md', ...found]) {
